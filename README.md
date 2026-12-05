@@ -6,12 +6,11 @@ Lehman College | Fall 2026
 
 ## Project Overview
 
-PharmacyPortal 2.0 is a database-driven web application designed to manage patients, pharmacists, prescriptions, medication inventory, and sales.
+This PharmacyPortal 2.0 is a database-driven web application designed to manage patients, pharmacists, prescriptions, medication inventory, and sales.
 
-The project was developed by completing the provided starter code while preserving its original application architecture.
+The project was provided with starter code, I added some codes and made changes while preserving its original application architecture.
 
 ## Technologies Used
-
 - PHP
 - MariaDB (10.11.16)
 - HTML and CSS
