@@ -10,14 +10,14 @@ This PharmacyPortal 2.0 is a database-driven web application designed to manage 
 
 The project was provided with starter code, I added some codes and made changes while preserving its original application architecture.
 
-## Technologies Used
+## software Used
 - PHP
 - MariaDB (10.11.16)
 - HTML and CSS
 - XAMPP and phpMyAdmin
 - Visual Studio Code
 
-## Changes and Implementations
+## Changes and Implementations from the starter code pack:
 
 - **PharmacyDatabase.php:** Completed six TODO methods for user registration, prescription creation, inventory retrieval, patient history, low-stock reporting, and sale processing.
 - **PharmacyServer.php:** Completed five TODO controller actions to connect the website with the database.
@@ -50,7 +50,7 @@ The project was provided with starter code, I added some codes and made changes 
 7. Open the application using:
    `http://localhost/PharmacyPortal2/`
 
-Rename the downloaded project folder to PharmacyPortal2 if necessary.
+Rename the downloaded project folder to PharmacyPortal2 if necessary probably better.
 
 ## Testing
 
