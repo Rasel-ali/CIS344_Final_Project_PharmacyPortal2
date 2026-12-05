@@ -1,7 +1,7 @@
 
 # PharmacyPortal 2.0
 
-CIS 344 — Database Design and Programming  
+CIS 344 - Database Design and Programming  
 Lehman College | Fall 2026
 
 ## Project Overview
